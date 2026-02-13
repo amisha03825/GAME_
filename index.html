@@ -2,7 +2,38 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Click the Box Game</title>
+
+    <!-- SEO Title Tag -->
+    <title>Click the Box Game - Free Online Reflex Game | HTML JavaScript Game</title>
+
+    <!-- Meta Description -->
+    <meta name="description" content="Play Click the Box Game online. Improve your reflex speed with this fun HTML, CSS and JavaScript browser game.">
+
+    <!-- Robots Meta -->
+    <meta name="robots" content="index, follow">
+
+    <!-- Mobile Optimization -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://www.example.com/click-the-box-game">
+
+    <!-- Open Graph Social Tags -->
+    <meta property="og:title" content="Click the Box Game - Free Reflex Game">
+    <meta property="og:description" content="Challenge your speed by clicking the moving box and increasing your score!">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="preview.jpg">
+
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "VideoGame",
+      "name": "Click the Box Game",
+      "description": "A simple reflex-based browser game built using HTML, CSS and JavaScript."
+    }
+    </script>
+
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -37,13 +68,16 @@
         }
     </style>
 </head>
+
 <body>
 
-<h1>🎯 Click the Box Game</h1>
+<!-- Main Heading with Keyword -->
+<h1>🎯 Click the Box Reflex Game</h1>
+
 <p id="score">Score: 0</p>
 
 <div id="gameArea">
-    <div id="box"></div>
+    <div id="box" title="Click the moving box to increase score"></div>
 </div>
 
 <script>
@@ -69,7 +103,6 @@
         moveBox();
     });
 
-    // Initial position
     moveBox();
 </script>
 
